@@ -6,7 +6,7 @@
 
 # ZP　·　可以玩的作品集
 
-**[下载作品集 ZIP](https://github.com/zhangpan983-coder/-/archive/refs/heads/zp-collection.zip)**　　12 件作品　/　13 个体验入口
+**[下载作品集 ZIP](https://github.com/zhangpan983-coder/-/archive/refs/heads/main.zip)**　　12 件作品　/　13 个体验入口
 
 从羊村出发，在江南造一座园子，或骑着岩羊冲下雪坡。
 

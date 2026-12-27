@@ -2,8 +2,8 @@ import {readFileSync, writeFileSync, existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 process.chdir(fileURLToPath(new URL('.',import.meta.url)));
 
-const repo = 'https://github.com/zhangpan983-coder/-/tree/zp-collection';
-const archive = 'https://github.com/zhangpan983-coder/-/archive/refs/heads/zp-collection.zip';
+const repo = 'https://github.com/zhangpan983-coder/-';
+const archive = repo + '/archive/refs/heads/main.zip';
 const labels = {all:'全部',roam:'场景漫游',game:'互动游戏',web:'创意网站'};
 const works = JSON.parse(readFileSync('projects.json','utf8'));
 const cover = id => 'covers/'+id+(existsSync('dist/covers/'+id+'.png')?'.png':'.jpg');

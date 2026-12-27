@@ -206,4 +206,10 @@ footer{margin-top:32px;font-size:.8rem}
 @container (max-width:368px){
   [data-id=village] .meta{display:none}
 }
+.gallery:not(.list) [data-id=jade]{container-type:inline-size}
+@container (max-width:390px){
+  [data-id=jade] .caption{bottom:4cqw}
+  [data-id=jade] .caption h2{font-size:min(5.3cqw,1.2rem)}
+  [data-id=jade] .meta{margin-top:4px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
