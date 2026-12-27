@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ZP 作品集 · 游戏与网站</title>
+<meta name="description" content="浏览 ZP 的互动作品。逛羊村、造园林、骑着岩羊冲下雪坡，或看看弧形展厅和创意网站。">
+<meta property="og:title" content="ZP · 可以玩的作品集">
+<meta property="og:description" content="场景漫游、互动游戏与创意网站。点开封面，进入作品。">
+<meta property="og:image" content="https://zp-collection.zhangpan983.chatgpt.site/covers/village.jpg">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
+ <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7A11.6 11.6 0 0 0 8.33 23.3c.58.1.79-.25.79-.56v-2.16c-3.23.71-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.97.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.73 0-1.27.46-2.3 1.2-3.11-.12-.3-.52-1.48.12-3.07 0 0 .98-.31 3.19 1.19A11 11 0 0 1 12 6.31a11 11 0 0 1 2.9.39c2.22-1.5 3.2-1.19 3.2-1.19.64 1.59.24 2.77.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+ <symbol id="dice" viewBox="0 0 24 24"><g transform="rotate(-14 12 12)"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path stroke-width="2.8" d="M8.5 8.5h.01M12 12h.01M15.5 15.5h.01"/></g></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.4"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.4"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.4"/><rect x="14" y="14" width="6.5" height="6.5" rx="1.4"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.4M3 12h.4M3 19h.4"/></symbol>
+ <symbol id="roam" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
+ <symbol id="game" viewBox="0 0 24 24"><path d="M7 5h10c3 0 4 3 5 11 .4 3.5-2.3 4.5-4.3 2.4L15.4 16H8.6l-2.3 2.4C4.3 20.5 1.6 19.5 2 16 3 8 4 5 7 5Z"/><path d="M5.7 10.6h4M7.7 8.6v4M15 11.6h.1M17.7 9.4h.1"/></symbol>
+ <symbol id="web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+ <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+ <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12Q12-4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+</svg>
+<div class="wrap">
+ <header>
+  <a class="logo" href="./index.html" aria-label="ZP 作品集首页"><b>ZP</b><img src="mark.svg" alt="" width="23" height="23"><span>Playground</span></a>
+  <nav><button id="random" title="随机打开一个作品"><svg><use href="#dice"/></svg>随机逛逛</button><a class="github" href="https://github.com/zhangpan983-coder/-/tree/zp-collection" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a></nav>
+ </header>
+ <main>
+  <div class="intro">
+   <h1><span>可以玩</span>的作品集<em>。</em></h1>
+   <p>这里收录了我做的游戏、漫游场景和创意网站。点开封面就能体验。</p>
+  </div>
+  <div class="tools">
+   <div class="filters" role="group" aria-label="作品分类"><button data-cat="all" aria-pressed="true">全部<small>12</small></button><button data-cat="roam" aria-pressed="false"><svg aria-hidden="true"><use href="#roam"/></svg>场景漫游<small>4</small></button><button data-cat="game" aria-pressed="false"><svg aria-hidden="true"><use href="#game"/></svg>互动游戏<small>3</small></button><button data-cat="web" aria-pressed="false"><svg aria-hidden="true"><use href="#web"/></svg>创意网站<small>5</small></button></div>
+   <div class="options">
+    <label class="query"><svg><use href="#search"/></svg><input type="search" aria-label="搜索作品" placeholder="搜索作品" autocomplete="off" maxlength="80"><kbd>/</kbd></label>
+    <div class="modes" role="group" aria-label="浏览方式"><button data-mode="grid" aria-label="网格视图" title="网格视图" aria-pressed="true"><svg><use href="#grid"/></svg></button><button data-mode="list" aria-label="列表视图" title="列表视图" aria-pressed="false"><svg><use href="#list"/></svg></button></div>
+   </div>
+  </div>
+  <div class="sr" aria-live="polite" id="count"></div>
+  <section class="gallery" aria-label="作品">
+   <article data-id="village" data-category="roam" data-device="电脑或手机横屏" data-search="village 羊村与狼堡 场景漫游 动画世界 从羊村门口出发，穿过树林去狼堡，沿途找找藏起来的发明。 电脑或手机横屏 喜羊羊 灰太狼 晴风村口 卡通 童年 3D 00后 ">
+    <a class="work" href="https://zp-breezegate.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开羊村与狼堡">
+     <div class="cover"><img src="covers/village.jpg" alt="" fetchpriority="high"></div>
+     <div class="caption">
+      <h2>羊村与狼堡</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#roam"/></svg>场景漫游<i></i>动画世界</div>
+      <p>从羊村门口出发，穿过树林去狼堡，沿途找找藏起来的发明。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览羊村与狼堡" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="rush" data-category="game" data-device="键盘或触屏" data-search="rush 雪岭狂奔 互动游戏 雪山竞速 选一头坐骑，越过吊桥和冰洞，冲下 1.91 公里的雪道。 键盘或触屏 绝境速降 岩羊 雪狼 牦牛 大角鹿 滑雪 3D ">
+    <a class="work" href="https://zp-horn-rush.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开雪岭狂奔">
+     <div class="cover"><img src="covers/rush.jpg" alt="" fetchpriority="high"></div>
+     <div class="caption">
+      <h2>雪岭狂奔</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#game"/></svg>互动游戏<i></i>雪山竞速</div>
+      <p>选一头坐骑，越过吊桥和冰洞，冲下 1.91 公里的雪道。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览雪岭狂奔" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="garden" data-category="roam" data-device="电脑键鼠" data-search="garden 应天府 · 造园记 场景漫游 江南园林 从空地开始，挖池、架桥、盖屋，切到第一人称走进自己的园子。 电脑键鼠 斜阳里 园林 漫游 九园游赏 建造 3D 古风 钓鱼 斜阳里 · 原园漫游">
+    <a class="work" href="https://zp-yingtian.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开应天府 · 造园记">
+     <div class="cover"><img src="covers/garden.jpg" alt="" fetchpriority="high"></div>
+     <div class="caption">
+      <h2>应天府 · 造园记</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#roam"/></svg>场景漫游<i></i>江南园林</div>
+      <p>从空地开始，挖池、架桥、盖屋，切到第一人称走进自己的园子。</p>
+     </div>
+    </a>
+    <a class="extra" href="https://zp-yingtian.zhangpan983.chatgpt.site/classic" target="_blank" rel="noopener" aria-label="斜阳里 · 原园漫游">原园漫游</a>
+    <button class="peek" aria-label="预览应天府 · 造园记" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="salt" data-category="game" data-device="鼠标或触屏" data-search="salt 咸鱼飞升 互动游戏 休闲切菜 试着切中这条总能躲过菜刀的咸鱼，解锁九件隐藏奖励。 鼠标或触屏 厨房 砧板 切配菜 跳舞 解压 ">
+    <a class="work" href="https://zp-saltrise.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开咸鱼飞升">
+     <div class="cover"><img src="covers/salt.jpg" alt="" loading="lazy"></div>
+     <div class="caption">
+      <h2>咸鱼飞升</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#game"/></svg>互动游戏<i></i>休闲切菜</div>
+      <p>试着切中这条总能躲过菜刀的咸鱼，解锁九件隐藏奖励。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览咸鱼飞升" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="nord" data-category="web" data-device="建议大屏浏览" data-search="nord Atelier Nord 创意网站 弧幕展厅 沿着弧形展墙移动，近看每一张动态设计作品。 建议大屏浏览 动态设计 画廊 展览 MotionSites Long Wall ">
+    <a class="work" href="https://atelier-nord-long-wall-zp.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开Atelier Nord">
+     <div class="cover"><img src="covers/nord.jpg" alt="" loading="lazy"></div>
+     <div class="caption">
+      <h2>Atelier Nord</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#web"/></svg>创意网站<i></i>弧幕展厅</div>
+      <p>沿着弧形展墙移动，近看每一张动态设计作品。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览Atelier Nord" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="jade" data-category="roam" data-device="键鼠或触屏" data-search="jade 玉龙雪山 · 听雪 场景漫游 古镇寻印 沿水车走进古镇，喝茶、染布、写愿牌，等一场日照金山。 键鼠或触屏 山门听雪 听雪古镇 七印 云南 丽江 3D 雪山 V6 ">
+    <a class="work" href="https://zp-yulong-jade-dawn.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开玉龙雪山 · 听雪">
+     <div class="cover"><img src="covers/jade.jpg" alt="" loading="lazy"></div>
+     <div class="caption">
+      <h2>玉龙雪山 · 听雪</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#roam"/></svg>场景漫游<i></i>古镇寻印</div>
+      <p>沿水车走进古镇，喝茶、染布、写愿牌，等一场日照金山。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览玉龙雪山 · 听雪" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="ccsu" data-category="game" data-device="键盘或触屏" data-search="ccsu 长大日记 互动游戏 像素校园 在像素版长沙学院逛双湖、找同学，为琴湖音乐会收集六段声音。 键盘或触屏 长沙大学 CCSU 像素风 探索 校园 漫游 ">
+    <a class="work" href="https://zp-ccsu.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开长大日记">
+     <div class="cover"><img src="covers/ccsu.jpg" alt="" loading="lazy"></div>
+     <div class="caption">
+      <h2>长大日记</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#game"/></svg>互动游戏<i></i>像素校园</div>
+      <p>在像素版长沙学院逛双湖、找同学，为琴湖音乐会收集六段声音。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览长大日记" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="sun" data-category="roam" data-device="电脑键鼠" data-search="sun 初晴 · 回家 场景漫游 室内漫步 沿弧形木梯走上阁楼，推开阳台门，在有阳光的窗边坐一会儿。 电脑键鼠 小屋 复式 公寓 家居 第一人称 3D sunroom ">
+    <a class="work" href="https://zp-sunroom.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开初晴 · 回家">
+     <div class="cover"><img src="covers/sun.jpg" alt="" loading="lazy"></div>
+     <div class="caption">
+      <h2>初晴 · 回家</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#roam"/></svg>场景漫游<i></i>室内漫步</div>
+      <p>沿弧形木梯走上阁楼，推开阳台门，在有阳光的窗边坐一会儿。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览初晴 · 回家" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="vantare" data-category="web" data-device="建议大屏浏览" data-search="vantare Vantare 创意网站 汽车定制 走进汽车定制工坊，浏览改装案例和车身细节。 建议大屏浏览 Bespoke Atelier 跑车 汽车 品牌 ">
+    <a class="work" href="https://zp-vantare-atelier.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开Vantare">
+     <div class="cover"><img src="covers/vantare.jpg" alt="" loading="lazy"></div>
+     <div class="caption">
+      <h2>Vantare</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#web"/></svg>创意网站<i></i>汽车定制</div>
+      <p>走进汽车定制工坊，浏览改装案例和车身细节。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览Vantare" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="aperture" data-category="web" data-device="建议大屏浏览" data-search="aperture Aperture Row 创意网站 复古相机 转动光圈环，浏览柏林相机店的古董相机。 建议大屏浏览 Vintage Cameras Berlin 摄影 胶片 商店 ">
+    <a class="work" href="https://aperture-row-berlin-zp.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开Aperture Row">
+     <div class="cover"><img src="covers/aperture.jpg" alt="" loading="lazy"></div>
+     <div class="caption">
+      <h2>Aperture Row</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#web"/></svg>创意网站<i></i>复古相机</div>
+      <p>转动光圈环，浏览柏林相机店的古董相机。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览Aperture Row" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="deepfrost" data-category="web" data-device="建议大屏浏览" data-search="deepfrost Deepfrost 创意网站 峡湾旅宿 滚动页面，穿过玻璃，走进挪威峡湾边的雪地木屋。 建议大屏浏览 酒店 挪威 雪山 Kvitfjord 旅馆 民宿 ">
+    <a class="work" href="https://deepfrost-kvitfjord.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开Deepfrost">
+     <div class="cover"><img src="covers/deepfrost.jpg" alt="" loading="lazy"></div>
+     <div class="caption">
+      <h2>Deepfrost</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#web"/></svg>创意网站<i></i>峡湾旅宿</div>
+      <p>滚动页面，穿过玻璃，走进挪威峡湾边的雪地木屋。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览Deepfrost" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article>
+   <article data-id="vitre" data-category="web" data-device="建议大屏浏览" data-search="vitre Vitre 创意网站 咖啡烘焙 看看里斯本烘焙店本周的咖啡豆，逛逛它的线上商店。 建议大屏浏览 Coffee Roasters Lisbon 精品咖啡 电商 品牌 ">
+    <a class="work" href="https://zp-vitre-coffee.zhangpan983.chatgpt.site/" target="_blank" rel="noopener" aria-label="打开Vitre">
+     <div class="cover"><img src="covers/vitre.jpg" alt="" loading="lazy"></div>
+     <div class="caption">
+      <h2>Vitre</h2>
+      <div class="meta"><svg aria-hidden="true"><use href="#web"/></svg>创意网站<i></i>咖啡烘焙</div>
+      <p>看看里斯本烘焙店本周的咖啡豆，逛逛它的线上商店。</p>
+     </div>
+    </a>
+    
+    <button class="peek" aria-label="预览Vitre" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#eye"/></svg><span>预览</span></button>
+   </article></section>
+  <div class="empty" hidden><h2>没有找到匹配的作品</h2><button id="reset">查看全部作品</button></div>
+ </main>
+ <footer><span>© 2026 ZP Playground</span><a href="https://github.com/zhangpan983-coder/-/tree/zp-collection" target="_blank" rel="noopener">GitHub 作品目录</a></footer>
+</div>
+<dialog aria-labelledby="dialog-title">
+ <div class="bar">
+  <h2 id="dialog-title"></h2><div class="links"><a id="other" target="_blank" rel="noopener"></a><a id="open" target="_blank" rel="noopener">单独打开</a></div>
+  <button id="close-dialog" aria-label="关闭预览"><svg><use href="#close"/></svg></button>
+ </div>
+ <div class="stage"></div>
+ <div class="notice"><span id="device"></span><span>预览加载较慢时，可单独打开。</span></div>
+</dialog>
+</body>
+</html>

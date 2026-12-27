@@ -1,0 +1,126 @@
+[
+  {
+    "id": "village",
+    "title": "羊村与狼堡",
+    "category": "roam",
+    "tag": "动画世界",
+    "description": "从羊村门口出发，穿过树林去狼堡，沿途找找藏起来的发明。",
+    "url": "https://zp-breezegate.zhangpan983.chatgpt.site/",
+    "keywords": "喜羊羊 灰太狼 晴风村口 卡通 童年 3D 00后",
+    "device": "电脑或手机横屏"
+  },
+  {
+    "id": "rush",
+    "title": "雪岭狂奔",
+    "category": "game",
+    "tag": "雪山竞速",
+    "description": "选一头坐骑，越过吊桥和冰洞，冲下 1.91 公里的雪道。",
+    "url": "https://zp-horn-rush.zhangpan983.chatgpt.site/",
+    "keywords": "绝境速降 岩羊 雪狼 牦牛 大角鹿 滑雪 3D",
+    "device": "键盘或触屏"
+  },
+  {
+    "id": "garden",
+    "title": "应天府 · 造园记",
+    "category": "roam",
+    "tag": "江南园林",
+    "description": "从空地开始，挖池、架桥、盖屋，切到第一人称走进自己的园子。",
+    "url": "https://zp-yingtian.zhangpan983.chatgpt.site/",
+    "keywords": "斜阳里 园林 漫游 九园游赏 建造 3D 古风 钓鱼",
+    "device": "电脑键鼠",
+    "extra": {
+      "label": "斜阳里 · 原园漫游",
+      "url": "https://zp-yingtian.zhangpan983.chatgpt.site/classic"
+    }
+  },
+  {
+    "id": "salt",
+    "title": "咸鱼飞升",
+    "category": "game",
+    "tag": "休闲切菜",
+    "description": "试着切中这条总能躲过菜刀的咸鱼，解锁九件隐藏奖励。",
+    "url": "https://zp-saltrise.zhangpan983.chatgpt.site/",
+    "keywords": "厨房 砧板 切配菜 跳舞 解压",
+    "device": "鼠标或触屏"
+  },
+  {
+    "id": "nord",
+    "title": "Atelier Nord",
+    "category": "web",
+    "tag": "弧幕展厅",
+    "description": "沿着弧形展墙移动，近看每一张动态设计作品。",
+    "url": "https://atelier-nord-long-wall-zp.zhangpan983.chatgpt.site/",
+    "keywords": "动态设计 画廊 展览 MotionSites Long Wall",
+    "device": "建议大屏浏览"
+  },
+  {
+    "id": "jade",
+    "title": "玉龙雪山 · 听雪",
+    "category": "roam",
+    "tag": "古镇寻印",
+    "description": "沿水车走进古镇，喝茶、染布、写愿牌，等一场日照金山。",
+    "url": "https://zp-yulong-jade-dawn.zhangpan983.chatgpt.site/",
+    "keywords": "山门听雪 听雪古镇 七印 云南 丽江 3D 雪山 V6",
+    "device": "键鼠或触屏"
+  },
+  {
+    "id": "ccsu",
+    "title": "长大日记",
+    "category": "game",
+    "tag": "像素校园",
+    "description": "在像素版长沙学院逛双湖、找同学，为琴湖音乐会收集六段声音。",
+    "url": "https://zp-ccsu.zhangpan983.chatgpt.site/",
+    "keywords": "长沙大学 CCSU 像素风 探索 校园 漫游",
+    "device": "键盘或触屏"
+  },
+  {
+    "id": "sun",
+    "title": "初晴 · 回家",
+    "category": "roam",
+    "tag": "室内漫步",
+    "description": "沿弧形木梯走上阁楼，推开阳台门，在有阳光的窗边坐一会儿。",
+    "url": "https://zp-sunroom.zhangpan983.chatgpt.site/",
+    "keywords": "小屋 复式 公寓 家居 第一人称 3D sunroom",
+    "device": "电脑键鼠"
+  },
+  {
+    "id": "vantare",
+    "title": "Vantare",
+    "category": "web",
+    "tag": "汽车定制",
+    "description": "走进汽车定制工坊，浏览改装案例和车身细节。",
+    "url": "https://zp-vantare-atelier.zhangpan983.chatgpt.site/",
+    "keywords": "Bespoke Atelier 跑车 汽车 品牌",
+    "device": "建议大屏浏览"
+  },
+  {
+    "id": "aperture",
+    "title": "Aperture Row",
+    "category": "web",
+    "tag": "复古相机",
+    "description": "转动光圈环，浏览柏林相机店的古董相机。",
+    "url": "https://aperture-row-berlin-zp.zhangpan983.chatgpt.site/",
+    "keywords": "Vintage Cameras Berlin 摄影 胶片 商店",
+    "device": "建议大屏浏览"
+  },
+  {
+    "id": "deepfrost",
+    "title": "Deepfrost",
+    "category": "web",
+    "tag": "峡湾旅宿",
+    "description": "滚动页面，穿过玻璃，走进挪威峡湾边的雪地木屋。",
+    "url": "https://deepfrost-kvitfjord.zhangpan983.chatgpt.site/",
+    "keywords": "酒店 挪威 雪山 Kvitfjord 旅馆 民宿",
+    "device": "建议大屏浏览"
+  },
+  {
+    "id": "vitre",
+    "title": "Vitre",
+    "category": "web",
+    "tag": "咖啡烘焙",
+    "description": "看看里斯本烘焙店本周的咖啡豆，逛逛它的线上商店。",
+    "url": "https://zp-vitre-coffee.zhangpan983.chatgpt.site/",
+    "keywords": "Coffee Roasters Lisbon 精品咖啡 电商 品牌",
+    "device": "建议大屏浏览"
+  }
+]
