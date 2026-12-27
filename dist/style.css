@@ -194,4 +194,16 @@ footer{margin-top:32px;font-size:.8rem}
 }
 @media(max-width:360px){.logo b,.logo>img{display:none}}
 @media(max-height:470px) and (orientation:landscape){.stage-coin{width:36dvh;margin:0 auto 5px}.medal-bar,.choices{padding:6px 15px}.choices button{max-width:13dvh}.medal-name{margin-bottom:5px;font-size:1rem}}
+.gallery:not(.list) [data-id=village]{container-type:inline-size}
+.gallery:not(.list) [data-id=village] .cover:after{background:linear-gradient(0deg,#0c1023d9,transparent 37%);mask-image:linear-gradient(90deg,#000 16%,#0003 44%,#0003 56%,#000 88%)}
+.gallery:not(.list) [data-id=village] .caption{text-shadow:0 1px 4px #12172fa3}
+.gallery:not(.list) [data-id=village] .meta{gap:5px;font-size:clamp(.8rem,3.1cqw,.86rem)}
+@container (max-width:403px){
+  [data-id=village] .caption{left:4.4cqw}
+  [data-id=village] .caption h2{font-size:min(5.5cqw,1.32rem)}
+  [data-id=village] .meta svg{display:none}
+}
+@container (max-width:368px){
+  [data-id=village] .meta{display:none}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

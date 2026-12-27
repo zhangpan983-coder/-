@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://zp-breezegate.zhangpan983.chatgpt.site/"><img src="dist/covers/village.jpg" width="100%" alt="羊村与狼堡"></a>
+<a href="https://zp-breezegate.zhangpan983.chatgpt.site/"><img src="dist/covers/village.png" width="100%" alt="羊村与狼堡"></a>
 <p><strong><a href="https://zp-breezegate.zhangpan983.chatgpt.site/">羊村与狼堡</a></strong>　<sub>动画世界</sub></p>
 <p>从羊村门口出发，穿过树林去狼堡，沿途找找藏起来的发明。</p>
 <sub>电脑或手机横屏</sub>
@@ -124,7 +124,7 @@
 本分支独立维护合集网页、实景预览和 ZP 圆徽。各作品沿用原有发布地址。
 
 1. 在 [projects.json](projects.json) 中添加条目。分类使用 roam（场景漫游）、game（互动游戏）、web（创意网站）。
-2. 将同名 JPG 封面放入 [dist/covers](dist/covers)，文件名使用作品的 id。
+2. 将同名 JPG 或 PNG 封面放入 [dist/covers](dist/covers)，文件名使用作品的 id。
 3. 运行 `node build.mjs`，同步生成 README 和 [网页](dist/index.html)。在线版通过 Sites 单独发布。
 
 </details>

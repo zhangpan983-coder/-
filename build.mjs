@@ -6,9 +6,10 @@ const repo = 'https://github.com/zhangpan983-coder/-/tree/zp-collection';
 const live = 'https://zp-collection.zhangpan983.chatgpt.site/';
 const labels = {all:'全部',roam:'场景漫游',game:'互动游戏',web:'创意网站'};
 const works = JSON.parse(readFileSync('projects.json','utf8'));
+const cover = id => 'covers/'+id+(existsSync('dist/covers/'+id+'.png')?'.png':'.jpg');
 const ids=new Set(), urls=new Set();
 for (const w of works) {
-  if (!/^[a-z0-9-]+$/.test(w.id) || ids.has(w.id) || !existsSync('dist/covers/'+w.id+'.jpg')) throw Error('Check ID and cover: '+w.id);
+  if (!/^[a-z0-9-]+$/.test(w.id) || ids.has(w.id) || !existsSync('dist/'+cover(w.id))) throw Error('Check ID and cover: '+w.id);
   ids.add(w.id);
   if (!['roam','game','web'].includes(w.category) || !w.title || !w.description || !w.tag || !w.device) throw Error('Incomplete work: '+w.id);
   for(const url of w.extra ? [w.url,w.extra.url] : [w.url]) {
@@ -28,7 +29,7 @@ const cards = works.map((w,i)=>{
   return `
    <article data-id="${id}" data-category="${c}" data-device="${esc(device)}" data-search="${esc(haystack)}">
     <a class="work" href="${esc(url)}" target="_blank" rel="noopener" aria-label="打开${esc(title)}">
-     <div class="cover"><img src="covers/${id}.jpg" alt="" ${i<3?'fetchpriority="high"':'loading="lazy"'}></div>
+     <div class="cover"><img src="${cover(id)}" alt="" ${i<3?'fetchpriority="high"':'loading="lazy"'}></div>
      <div class="caption">
       <h2>${esc(title)}</h2>
       <div class="meta">${icon(c)}${labels[c]}<i></i>${esc(tag)}</div>
@@ -63,7 +64,7 @@ const rows = (items,cols)=>{
     if(i && i%cols===0)lines.push('</tr>','<tr>');
     const url=esc(w.url),title=esc(w.title);
     lines.push(`<td width="${Math.floor(100/cols)}%" valign="top">`,
-      `<a href="${url}"><img src="dist/covers/${w.id}.jpg" width="100%" alt="${title}"></a>`,
+      `<a href="${url}"><img src="dist/${cover(w.id)}" width="100%" alt="${title}"></a>`,
       `<p><strong><a href="${url}">${title}</a></strong>　<sub>${esc(w.tag)}</sub></p>`,
       `<p>${esc(w.description)}</p>`,
       '<sub>'+esc(w.device)+(w.extra?`　<a href="${esc(w.extra.url)}">${esc(w.extra.label)}</a>`:'')+'</sub>','</td>');
@@ -79,7 +80,7 @@ for (const c of Object.keys(labels).slice(1)){
 lines.push('---','','<details>','<summary>作品清单与更新方式</summary>','',
   '本分支独立维护合集网页、实景预览和 ZP 圆徽。各作品沿用原有发布地址。','',
   '1. 在 [projects.json](projects.json) 中添加条目。分类使用 '+Object.keys(labels).slice(1).map(c=>c+'（'+labels[c]+'）').join('、')+'。',
-  '2. 将同名 JPG 封面放入 [dist/covers](dist/covers)，文件名使用作品的 id。',
+  '2. 将同名 JPG 或 PNG 封面放入 [dist/covers](dist/covers)，文件名使用作品的 id。',
   '3. 运行 `node build.mjs`，同步生成 README 和 [网页](dist/index.html)。在线版通过 Sites 单独发布。','',
   '</details>','',
   '<p align="center"><sub>ZP PLAYGROUND　·　<a href="'+live+'">浏览全部作品</a></sub></p>','');
