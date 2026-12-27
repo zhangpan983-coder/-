@@ -3,7 +3,7 @@ import {fileURLToPath} from 'node:url';
 process.chdir(fileURLToPath(new URL('.',import.meta.url)));
 
 const repo = 'https://github.com/zhangpan983-coder/-/tree/zp-collection';
-const live = 'https://zp-collection.zhangpan983.chatgpt.site/';
+const archive = 'https://github.com/zhangpan983-coder/-/archive/refs/heads/zp-collection.zip';
 const labels = {all:'全部',roam:'场景漫游',game:'互动游戏',web:'创意网站'};
 const works = JSON.parse(readFileSync('projects.json','utf8'));
 const cover = id => 'covers/'+id+(existsSync('dist/covers/'+id+'.png')?'.png':'.jpg');
@@ -44,18 +44,20 @@ const badges = ["草莓粉汽水玻璃","霜感蓝光","酸铬银","霓虹粉黑
 const badgeID = i=>String(i+1).padStart(2,'0');
 const thumb = i=>`<span class="coin"><img src="icons/${badgeID(i)}.png" alt=""><video muted loop playsinline preload="none" data-src="badges/${badgeID(i)}.mp4" aria-hidden="true"></video></span>`;
 const choices=badges.map((name,i)=>`<button type="button" data-badge="${badgeID(i)}" aria-label="${name}" title="${name}" aria-pressed="false"><img src="icons/${badgeID(i)}.png" alt=""></button>`).join('');
-const html=readFileSync('template.html','utf8').replaceAll('{{REPO}}',repo).replaceAll('{{LIVE}}',live).replace('{{FILTERS}}',()=>filters).replace('{{CARDS}}',()=>cards).replace('{{COINS}}',[0,2,1].map(thumb).join('')).replace('{{CHOICES}}',choices);
+const html=readFileSync('template.html','utf8').replaceAll('{{REPO}}',repo).replace('{{FILTERS}}',()=>filters).replace('{{CARDS}}',()=>cards).replace('{{COINS}}',[0,2,1].map(thumb).join('')).replace('{{CHOICES}}',choices);
 writeFileSync('dist/index.html',html);
 
 const lines=[
+  '<a name="catalog"></a>','',
   '<div align="center">','',
-  '<a href="'+live+'"><img src="dist/icons/profile.png" width="94" alt="ZP 流银头像"></a>','',
+  '<a href="dist/badges/avatar.png"><img src="dist/icons/profile.png" width="94" alt="ZP 流银头像"></a>','',
   '# ZP　·　可以玩的作品集','',
-  '**[打开作品集]('+live+')**　　'+works.length+' 件作品　/　'+urls.size+' 个体验入口','',
+  '**[下载作品集 ZIP]('+archive+')**　　'+works.length+' 件作品　/　'+urls.size+' 个体验入口','',
   '从羊村出发，在江南造一座园子，或骑着岩羊冲下雪坡。','',
-  Object.keys(labels).slice(1).map(c=>'**['+labels[c]+' · '+byCat(c).length+']('+live+'#'+c+')**').join('　　'),'',
-  badges.map((name,i)=>`<a href="${live}#badge-${badgeID(i)}"><img src="dist/icons/${badgeID(i)}.png" width="56" alt="${name}" title="${name}"></a>`).join(' '),'',
+  Object.keys(labels).slice(1).map(c=>'**['+labels[c]+' · '+byCat(c).length+'](#'+c+')**').join('　　'),'',
+  badges.map((name,i)=>`<a href="dist/badges/${badgeID(i)}.mp4"><img src="dist/icons/${badgeID(i)}.png" width="56" alt="${name}" title="${name}"></a>`).join(' '),'',
   '<sub>点击圆徽看动态材质，点击封面直接进入作品。</sub>','',
+  '<sub>完整解压 ZIP 后，双击 <code>dist/index.html</code> 即可离线浏览合集。打开具体网站或游戏需要联网。</sub>','',
   '</div>',''
 ];
 const rows = (items,cols)=>{
@@ -73,16 +75,16 @@ const rows = (items,cols)=>{
 };
 for (const c of Object.keys(labels).slice(1)){
   const group=byCat(c);
-  lines.push('## '+labels[c]+'　·　'+group.length,'');
+  lines.push('<a name="'+c+'"></a>','','## '+labels[c]+'　·　'+group.length,'');
   if(group.length===5){rows(group.slice(0,3),3);rows(group.slice(3),2)}
   else rows(group,group.length===4?2:3);
 }
 lines.push('---','','<details>','<summary>作品清单与更新方式</summary>','',
-  '本分支独立维护合集网页、实景预览和 ZP 圆徽。各作品沿用原有发布地址。','',
+  '本仓库收录作品目录、实景预览和 ZP 圆徽。各作品沿用原有体验链接。','',
   '1. 在 [projects.json](projects.json) 中添加条目。分类使用 '+Object.keys(labels).slice(1).map(c=>c+'（'+labels[c]+'）').join('、')+'。',
   '2. 将同名 JPG 或 PNG 封面放入 [dist/covers](dist/covers)，文件名使用作品的 id。',
-  '3. 运行 `node build.mjs`，同步生成 README 和 [网页](dist/index.html)。在线版通过 Sites 单独发布。','',
+  '3. 运行 `node build.mjs`，同步生成 README 和 [离线浏览页](dist/index.html)。','',
   '</details>','',
-  '<p align="center"><sub>ZP PLAYGROUND　·　<a href="'+live+'">浏览全部作品</a></sub></p>','');
+  '<p align="center"><sub>ZP PLAYGROUND　·　<a href="#catalog">返回目录</a></sub></p>','');
 writeFileSync('README.md',lines.join('\n'));
 console.log(works.length+' works / '+urls.size+' destinations');

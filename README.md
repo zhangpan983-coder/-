@@ -1,20 +1,26 @@
+<a name="catalog"></a>
+
 <div align="center">
 
-<a href="https://zp-collection.zhangpan983.chatgpt.site/"><img src="dist/icons/profile.png" width="94" alt="ZP 流银头像"></a>
+<a href="dist/badges/avatar.png"><img src="dist/icons/profile.png" width="94" alt="ZP 流银头像"></a>
 
 # ZP　·　可以玩的作品集
 
-**[打开作品集](https://zp-collection.zhangpan983.chatgpt.site/)**　　12 件作品　/　13 个体验入口
+**[下载作品集 ZIP](https://github.com/zhangpan983-coder/-/archive/refs/heads/zp-collection.zip)**　　12 件作品　/　13 个体验入口
 
 从羊村出发，在江南造一座园子，或骑着岩羊冲下雪坡。
 
-**[场景漫游 · 4](https://zp-collection.zhangpan983.chatgpt.site/#roam)**　　**[互动游戏 · 3](https://zp-collection.zhangpan983.chatgpt.site/#game)**　　**[创意网站 · 5](https://zp-collection.zhangpan983.chatgpt.site/#web)**
+**[场景漫游 · 4](#roam)**　　**[互动游戏 · 3](#game)**　　**[创意网站 · 5](#web)**
 
-<a href="https://zp-collection.zhangpan983.chatgpt.site/#badge-01"><img src="dist/icons/01.png" width="56" alt="草莓粉汽水玻璃" title="草莓粉汽水玻璃"></a> <a href="https://zp-collection.zhangpan983.chatgpt.site/#badge-02"><img src="dist/icons/02.png" width="56" alt="霜感蓝光" title="霜感蓝光"></a> <a href="https://zp-collection.zhangpan983.chatgpt.site/#badge-03"><img src="dist/icons/03.png" width="56" alt="酸铬银" title="酸铬银"></a> <a href="https://zp-collection.zhangpan983.chatgpt.site/#badge-04"><img src="dist/icons/04.png" width="56" alt="霓虹粉黑曜" title="霓虹粉黑曜"></a> <a href="https://zp-collection.zhangpan983.chatgpt.site/#badge-05"><img src="dist/icons/05.png" width="56" alt="液态玻璃" title="液态玻璃"></a> <a href="https://zp-collection.zhangpan983.chatgpt.site/#badge-06"><img src="dist/icons/06.png" width="56" alt="冰蓝珍珠" title="冰蓝珍珠"></a> <a href="https://zp-collection.zhangpan983.chatgpt.site/#badge-07"><img src="dist/icons/07.png" width="56" alt="霓虹街机" title="霓虹街机"></a> <a href="https://zp-collection.zhangpan983.chatgpt.site/#badge-08"><img src="dist/icons/08.png" width="56" alt="霓虹绿" title="霓虹绿"></a> <a href="https://zp-collection.zhangpan983.chatgpt.site/#badge-09"><img src="dist/icons/09.png" width="56" alt="彩虹光环" title="彩虹光环"></a>
+<a href="dist/badges/01.mp4"><img src="dist/icons/01.png" width="56" alt="草莓粉汽水玻璃" title="草莓粉汽水玻璃"></a> <a href="dist/badges/02.mp4"><img src="dist/icons/02.png" width="56" alt="霜感蓝光" title="霜感蓝光"></a> <a href="dist/badges/03.mp4"><img src="dist/icons/03.png" width="56" alt="酸铬银" title="酸铬银"></a> <a href="dist/badges/04.mp4"><img src="dist/icons/04.png" width="56" alt="霓虹粉黑曜" title="霓虹粉黑曜"></a> <a href="dist/badges/05.mp4"><img src="dist/icons/05.png" width="56" alt="液态玻璃" title="液态玻璃"></a> <a href="dist/badges/06.mp4"><img src="dist/icons/06.png" width="56" alt="冰蓝珍珠" title="冰蓝珍珠"></a> <a href="dist/badges/07.mp4"><img src="dist/icons/07.png" width="56" alt="霓虹街机" title="霓虹街机"></a> <a href="dist/badges/08.mp4"><img src="dist/icons/08.png" width="56" alt="霓虹绿" title="霓虹绿"></a> <a href="dist/badges/09.mp4"><img src="dist/icons/09.png" width="56" alt="彩虹光环" title="彩虹光环"></a>
 
 <sub>点击圆徽看动态材质，点击封面直接进入作品。</sub>
 
+<sub>完整解压 ZIP 后，双击 <code>dist/index.html</code> 即可离线浏览合集。打开具体网站或游戏需要联网。</sub>
+
 </div>
+
+<a name="roam"></a>
 
 ## 场景漫游　·　4
 
@@ -49,6 +55,8 @@
 </tr>
 </table>
 
+<a name="game"></a>
+
 ## 互动游戏　·　3
 
 <table>
@@ -73,6 +81,8 @@
 </td>
 </tr>
 </table>
+
+<a name="web"></a>
 
 ## 创意网站　·　5
 
@@ -121,12 +131,12 @@
 <details>
 <summary>作品清单与更新方式</summary>
 
-本分支独立维护合集网页、实景预览和 ZP 圆徽。各作品沿用原有发布地址。
+本仓库收录作品目录、实景预览和 ZP 圆徽。各作品沿用原有体验链接。
 
 1. 在 [projects.json](projects.json) 中添加条目。分类使用 roam（场景漫游）、game（互动游戏）、web（创意网站）。
 2. 将同名 JPG 或 PNG 封面放入 [dist/covers](dist/covers)，文件名使用作品的 id。
-3. 运行 `node build.mjs`，同步生成 README 和 [网页](dist/index.html)。在线版通过 Sites 单独发布。
+3. 运行 `node build.mjs`，同步生成 README 和 [离线浏览页](dist/index.html)。
 
 </details>
 
-<p align="center"><sub>ZP PLAYGROUND　·　<a href="https://zp-collection.zhangpan983.chatgpt.site/">浏览全部作品</a></sub></p>
+<p align="center"><sub>ZP PLAYGROUND　·　<a href="#catalog">返回目录</a></sub></p>
