@@ -39,24 +39,49 @@ const cards = works.map((w,i)=>{
     <button class="peek" aria-label="预览${esc(title)}" aria-haspopup="dialog">${icon('eye')}<span>预览</span></button>
    </article>`
 }).join('');
-const html=readFileSync('template.html','utf8').replaceAll('{{REPO}}',repo).replaceAll('{{LIVE}}',live).replace('{{FILTERS}}',()=>filters).replace('{{CARDS}}',()=>cards);
+const badges = ["草莓粉汽水玻璃","霜感蓝光","酸铬银","霓虹粉黑曜","液态玻璃","冰蓝珍珠","霓虹街机","霓虹绿","彩虹光环"];
+const badgeID = i=>String(i+1).padStart(2,'0');
+const thumb = i=>`<span class="coin"><img src="icons/${badgeID(i)}.png" alt=""><video muted loop playsinline preload="none" data-src="badges/${badgeID(i)}.mp4" aria-hidden="true"></video></span>`;
+const choices=badges.map((name,i)=>`<button type="button" data-badge="${badgeID(i)}" aria-label="${name}" title="${name}" aria-pressed="false"><img src="icons/${badgeID(i)}.png" alt=""></button>`).join('');
+const html=readFileSync('template.html','utf8').replaceAll('{{REPO}}',repo).replaceAll('{{LIVE}}',live).replace('{{FILTERS}}',()=>filters).replace('{{CARDS}}',()=>cards).replace('{{COINS}}',[0,2,1].map(thumb).join('')).replace('{{CHOICES}}',choices);
 writeFileSync('dist/index.html',html);
 
 const lines=[
-  '# ZP · 可以玩的作品集','',
-  '**[打开互动作品集]('+live+')**　·　'+works.length+' 件作品　·　'+urls.size+' 个体验入口','',
-  '选一张封面直接进入作品，也可以在[合集首页]('+live+')按类别筛选、搜索或预览。','',
-  Object.keys(labels).slice(1).map(c=>'['+labels[c]+' · '+byCat(c).length+']('+live+'#'+c+')').join('　/　'),''
+  '<div align="center">','',
+  '<a href="'+live+'"><img src="dist/icons/profile.png" width="94" alt="ZP 流银头像"></a>','',
+  '# ZP　·　可以玩的作品集','',
+  '**[打开作品集]('+live+')**　　'+works.length+' 件作品　/　'+urls.size+' 个体验入口','',
+  '从羊村出发，在江南造一座园子，或骑着岩羊冲下雪坡。','',
+  Object.keys(labels).slice(1).map(c=>'**['+labels[c]+' · '+byCat(c).length+']('+live+'#'+c+')**').join('　　'),'',
+  badges.map((name,i)=>`<a href="${live}#badge-${badgeID(i)}"><img src="dist/icons/${badgeID(i)}.png" width="56" alt="${name}" title="${name}"></a>`).join(' '),'',
+  '<sub>点击圆徽看动态材质，点击封面直接进入作品。</sub>','',
+  '</div>',''
 ];
-for (const c of Object.keys(labels).slice(1)) {
-  lines.push('## '+labels[c],'','| 实景预览 | 作品 | 体验 |','|:---:|:---|:---|');
-  for (const w of byCat(c)) {
-    const preview = `<a href="${esc(w.url)}"><img src="dist/covers/${w.id}.jpg" width="220" alt="${esc(w.title)}"></a>`;
-    const name = `**[${esc(w.title)}](${w.url})**<br>${esc(w.tag)}` + (w.extra?`<br>[${esc(w.extra.label)}](${w.extra.url})`:'');
-    lines.push(`| ${preview} | ${name} | ${esc(w.description)}<br><sub>${esc(w.device)}</sub> |`);
-  }
-  lines.push('');
+const rows = (items,cols)=>{
+  lines.push('<table>','<tr>');
+  items.forEach((w,i)=>{
+    if(i && i%cols===0)lines.push('</tr>','<tr>');
+    const url=esc(w.url),title=esc(w.title);
+    lines.push(`<td width="${Math.floor(100/cols)}%" valign="top">`,
+      `<a href="${url}"><img src="dist/covers/${w.id}.jpg" width="100%" alt="${title}"></a>`,
+      `<p><strong><a href="${url}">${title}</a></strong>　<sub>${esc(w.tag)}</sub></p>`,
+      `<p>${esc(w.description)}</p>`,
+      '<sub>'+esc(w.device)+(w.extra?`　<a href="${esc(w.extra.url)}">${esc(w.extra.label)}</a>`:'')+'</sub>','</td>');
+  });
+  lines.push('</tr>','</table>','');
+};
+for (const c of Object.keys(labels).slice(1)){
+  const group=byCat(c);
+  lines.push('## '+labels[c]+'　·　'+group.length,'');
+  if(group.length===5){rows(group.slice(0,3),3);rows(group.slice(3),2)}
+  else rows(group,group.length===4?2:3);
 }
-lines.push('## 维护合集','','本分支仅存放目录、预览截图和合集网页。各作品保留独立的发布地址。','','1. 按 [projects.json](projects.json) 中已有条目的格式添加作品。分类用 '+Object.keys(labels).slice(1).map(c=>c+'（'+labels[c]+'）').join('、')+'。','2. 将同名的 JPG 实景截图放入 [dist/covers](dist/covers) 目录，文件名使用作品的 id。','3. 用 Node.js 执行 `node build.mjs`，同步生成目录 README 和网页。打开 [dist/index.html](dist/index.html) 即可本地浏览。线上合集通过 Sites 单独发布。','');
+lines.push('---','','<details>','<summary>作品清单与更新方式</summary>','',
+  '本分支独立维护合集网页、实景预览和 ZP 圆徽。各作品沿用原有发布地址。','',
+  '1. 在 [projects.json](projects.json) 中添加条目。分类使用 '+Object.keys(labels).slice(1).map(c=>c+'（'+labels[c]+'）').join('、')+'。',
+  '2. 将同名 JPG 封面放入 [dist/covers](dist/covers)，文件名使用作品的 id。',
+  '3. 运行 `node build.mjs`，同步生成 README 和 [网页](dist/index.html)。在线版通过 Sites 单独发布。','',
+  '</details>','',
+  '<p align="center"><sub>ZP PLAYGROUND　·　<a href="'+live+'">浏览全部作品</a></sub></p>','');
 writeFileSync('README.md',lines.join('\n'));
 console.log(works.length+' works / '+urls.size+' destinations');

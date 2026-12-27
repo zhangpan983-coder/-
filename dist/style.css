@@ -19,8 +19,8 @@ header,nav,.tools,footer,.bar,.notice{display:flex;align-items:center;justify-co
 header{height:86px}
 .logo{line-height:1}
 .logo b{font:1000 italic 2.05rem/.95 "Arial Black","Segoe UI",sans-serif;letter-spacing:-.105em;transform:scaleX(1.09);margin:0 4px 0 1px}
-.logo img{margin-left:3px;transition:transform .4s ease}
-.logo:hover img{transform:rotate(90deg)}
+.logo>img{margin-left:3px;transition:transform .4s ease}
+.logo:hover>img{transform:rotate(90deg)}
 .logo span{text-transform:uppercase;letter-spacing:.14em;font:700 .78rem "Segoe UI",sans-serif;border-left:1px solid #cecac5;padding-left:16px;margin-left:16px}
 nav{gap:24px}
 nav a{height:40px;padding:0 16px;background:#ffffff85;border:1px solid #24232623;border-radius:22px}
@@ -146,4 +146,52 @@ footer{margin-top:32px;font-size:.8rem}
 .gallery:not(.list) .caption h2{font-size:1.15rem}.gallery:not(.list) .peek span{display:none}.gallery:not(.list) .caption{right:65px}
 }
 @media(max-height:560px) and (orientation:landscape){.bar{padding:4px 12px}.notice{display:none}.stage{height:calc(94dvh - 52px)}}
+.coin{display:block;aspect-ratio:1;overflow:hidden;border-radius:50%;background:#07070b;position:relative;isolation:isolate}
+.coin video,.coin img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.09);pointer-events:none}
+.logo .coin{width:44px;margin-right:12px;box-shadow:0 2px 6px #1c1f2620}
+.logo b{font-size:1.7rem}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:22px}
+.shelf{display:flex;flex-direction:column;gap:13px;padding:0 32px;align-self:center;border-radius:20px}
+.coins,.shelf-title,.medal-bar,.choices{display:flex;align-items:center;justify-content:center}
+.coins .coin{width:clamp(65px,5.9vw,87px);box-shadow:0 2px 2px #12152512,0 9px 13px -5px #14182a4d;transition:transform .35s}
+.coins .coin:nth-child(2){width:clamp(80px,7.2vw,108px);z-index:1;margin:0 -15px}
+.coins .coin:first-child{transform:rotate(-11deg)}
+.coins .coin:last-child{transform:rotate(11deg)}
+.shelf:hover .coin:first-child{transform:translateX(-6px) rotate(-17deg)}
+.shelf:hover .coin:last-child{transform:translateX(6px) rotate(17deg)}
+.shelf:hover .coin:nth-child(2){transform:translateY(-4px)}
+.shelf-title{gap:7px;font-size:.91rem;font-weight:600;color:#414246}
+.shelf-title small{font-size:.78rem;line-height:1;background:#e8e6e3;border-radius:12px;padding:4px 7px}
+#medals{width:min(700px,94vw);background:#101116;color:#fcfcfd;border:1px solid #ffffff2e;padding:0;overflow:auto}
+.medal-bar{gap:12px;padding:18px 22px}
+.medal-bar h2{flex:1;font-size:1.08rem}
+.medal-bar button{height:34px;min-width:34px;background:#ffffff14;border:1px solid #ffffff20;border-radius:22px}
+#toggle-motion{padding:0 16px}
+.stage-coin{width:min(320px,56vw,43dvh);margin:12px auto 24px;box-shadow:0 18px 48px #0008}
+.medal-name{text-align:center;font-size:1.22rem;letter-spacing:.04em;margin-bottom:23px;font-weight:600}
+.choices{border-top:1px solid #ffffff1f;gap:4px;padding:17px 20px;flex-wrap:wrap}
+.choices button{width:10.4%;padding:4px;aspect-ratio:1;border-radius:50%;border:2px solid transparent}
+.choices img{width:100%;display:block}
+.coin video{opacity:0}
+.coin video.ready{opacity:1}
+.coins .coin img,.stage-coin img{transform:none}
+.choices [aria-pressed=true]{border-color:#fff}
+.choices [aria-pressed=false]:hover{border-color:#ffffff66}
+@media(max-width:975px){.shelf{padding:0 9px}.shelf-title{font-size:.86rem}.intro p{max-width:26em;text-wrap:balance}}
+@media(max-width:760px){
+.logo .coin{width:38px;margin-right:8px}.logo b{font-size:1.5rem}.logo>img{width:16px;height:16px}
+.intro{align-items:flex-start;flex-direction:column;gap:18px;position:relative}
+.intro p{max-width:none}
+.shelf{flex-direction:row;gap:11px;align-self:flex-start;padding:0}
+.coins .coin,.coins .coin:nth-child(2){width:34px;box-shadow:0 2px 4px #1112}
+.coins .coin:nth-child(2){margin:0 -7px}
+.choices{gap:3px;padding:14px 10px}.choices button{width:10%;padding:2px}
+}
+@media(max-width:560px){
+.choices button{width:18%;max-width:64px;padding:3px}
+.medal-bar{padding:15px}.medal-name{margin-bottom:18px}
+.stage-coin{margin-top:6px}
+}
+@media(max-width:360px){.logo b,.logo>img{display:none}}
+@media(max-height:470px) and (orientation:landscape){.stage-coin{width:36dvh;margin:0 auto 5px}.medal-bar,.choices{padding:6px 15px}.choices button{max-width:13dvh}.medal-name{margin-bottom:5px;font-size:1rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

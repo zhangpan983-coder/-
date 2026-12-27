@@ -9,7 +9,7 @@
 <meta property="og:title" content="ZP · 可以玩的作品集">
 <meta property="og:description" content="场景漫游、互动游戏与创意网站。点开封面，进入作品。">
 <meta property="og:image" content="https://zp-collection.zhangpan983.chatgpt.site/covers/village.jpg">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="icon" href="icons/profile.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
@@ -28,13 +28,17 @@
 </svg>
 <div class="wrap">
  <header>
-  <a class="logo" href="./index.html" aria-label="ZP 作品集首页"><b>ZP</b><img src="mark.svg" alt="" width="23" height="23"><span>Playground</span></a>
+  <a class="logo" href="./index.html" aria-label="ZP 作品集首页"><i class="coin"><img src="badges/avatar.png" alt="ZP 流银头像" width="48" height="48"></i><b>ZP</b><img src="mark.svg" alt="" width="19" height="19"><span>Playground</span></a>
   <nav><button id="random" title="随机打开一个作品"><svg><use href="#dice"/></svg>随机逛逛</button><a class="github" href="https://github.com/zhangpan983-coder/-/tree/zp-collection" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a></nav>
  </header>
  <main>
   <div class="intro">
-   <h1><span>可以玩</span>的作品集<em>。</em></h1>
-   <p>这里收录了我做的游戏、漫游场景和创意网站。点开封面就能体验。</p>
+   <div><h1><span>可以玩</span>的作品集<em>。</em></h1>
+   <p>这里收录了我做的游戏、漫游场景和创意网站。点开封面就能体验。</p></div>
+   <button type="button" class="shelf" aria-haspopup="dialog" aria-label="查看九款 ZP 动态徽章">
+    <span class="coins" aria-hidden="true"><span class="coin"><img src="icons/01.png" alt=""><video muted loop playsinline preload="none" data-src="badges/01.mp4" aria-hidden="true"></video></span><span class="coin"><img src="icons/03.png" alt=""><video muted loop playsinline preload="none" data-src="badges/03.mp4" aria-hidden="true"></video></span><span class="coin"><img src="icons/02.png" alt=""><video muted loop playsinline preload="none" data-src="badges/02.mp4" aria-hidden="true"></video></span></span>
+    <span class="shelf-title">动态徽章 <small>9</small></span>
+   </button>
   </div>
   <div class="tools">
    <div class="filters" role="group" aria-label="作品分类"><button data-cat="all" aria-pressed="true">全部<small>12</small></button><button data-cat="roam" aria-pressed="false"><svg aria-hidden="true"><use href="#roam"/></svg>场景漫游<small>4</small></button><button data-cat="game" aria-pressed="false"><svg aria-hidden="true"><use href="#game"/></svg>互动游戏<small>3</small></button><button data-cat="web" aria-pressed="false"><svg aria-hidden="true"><use href="#web"/></svg>创意网站<small>5</small></button></div>
@@ -200,6 +204,15 @@
  </div>
  <div class="stage"></div>
  <div class="notice"><span id="device"></span><span>预览加载较慢时，可单独打开。</span></div>
+</dialog>
+<dialog id="medals" aria-labelledby="medal-title">
+ <div class="medal-bar"><h2 id="medal-title">ZP 动态徽章</h2>
+  <button type="button" id="toggle-motion">暂停</button>
+  <button type="button" id="dismiss" aria-label="关闭徽章"><svg><use href="#close"/></svg></button>
+ </div>
+ <div class="stage-coin coin"><img alt=""><video muted loop playsinline preload="none"></video></div>
+ <p class="medal-name" aria-live="polite"></p>
+ <div class="choices" role="group" aria-label="选择徽章材质"><button type="button" data-badge="01" aria-label="草莓粉汽水玻璃" title="草莓粉汽水玻璃" aria-pressed="false"><img src="icons/01.png" alt=""></button><button type="button" data-badge="02" aria-label="霜感蓝光" title="霜感蓝光" aria-pressed="false"><img src="icons/02.png" alt=""></button><button type="button" data-badge="03" aria-label="酸铬银" title="酸铬银" aria-pressed="false"><img src="icons/03.png" alt=""></button><button type="button" data-badge="04" aria-label="霓虹粉黑曜" title="霓虹粉黑曜" aria-pressed="false"><img src="icons/04.png" alt=""></button><button type="button" data-badge="05" aria-label="液态玻璃" title="液态玻璃" aria-pressed="false"><img src="icons/05.png" alt=""></button><button type="button" data-badge="06" aria-label="冰蓝珍珠" title="冰蓝珍珠" aria-pressed="false"><img src="icons/06.png" alt=""></button><button type="button" data-badge="07" aria-label="霓虹街机" title="霓虹街机" aria-pressed="false"><img src="icons/07.png" alt=""></button><button type="button" data-badge="08" aria-label="霓虹绿" title="霓虹绿" aria-pressed="false"><img src="icons/08.png" alt=""></button><button type="button" data-badge="09" aria-label="彩虹光环" title="彩虹光环" aria-pressed="false"><img src="icons/09.png" alt=""></button></div>
 </dialog>
 </body>
 </html>

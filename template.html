@@ -9,7 +9,7 @@
 <meta property="og:title" content="ZP · 可以玩的作品集">
 <meta property="og:description" content="场景漫游、互动游戏与创意网站。点开封面，进入作品。">
 <meta property="og:image" content="{{LIVE}}covers/village.jpg">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="icon" href="icons/profile.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
@@ -28,13 +28,17 @@
 </svg>
 <div class="wrap">
  <header>
-  <a class="logo" href="./index.html" aria-label="ZP 作品集首页"><b>ZP</b><img src="mark.svg" alt="" width="23" height="23"><span>Playground</span></a>
+  <a class="logo" href="./index.html" aria-label="ZP 作品集首页"><i class="coin"><img src="badges/avatar.png" alt="ZP 流银头像" width="48" height="48"></i><b>ZP</b><img src="mark.svg" alt="" width="19" height="19"><span>Playground</span></a>
   <nav><button id="random" title="随机打开一个作品"><svg><use href="#dice"/></svg>随机逛逛</button><a class="github" href="{{REPO}}" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a></nav>
  </header>
  <main>
   <div class="intro">
-   <h1><span>可以玩</span>的作品集<em>。</em></h1>
-   <p>这里收录了我做的游戏、漫游场景和创意网站。点开封面就能体验。</p>
+   <div><h1><span>可以玩</span>的作品集<em>。</em></h1>
+   <p>这里收录了我做的游戏、漫游场景和创意网站。点开封面就能体验。</p></div>
+   <button type="button" class="shelf" aria-haspopup="dialog" aria-label="查看九款 ZP 动态徽章">
+    <span class="coins" aria-hidden="true">{{COINS}}</span>
+    <span class="shelf-title">动态徽章 <small>9</small></span>
+   </button>
   </div>
   <div class="tools">
    <div class="filters" role="group" aria-label="作品分类">{{FILTERS}}</div>
@@ -56,6 +60,15 @@
  </div>
  <div class="stage"></div>
  <div class="notice"><span id="device"></span><span>预览加载较慢时，可单独打开。</span></div>
+</dialog>
+<dialog id="medals" aria-labelledby="medal-title">
+ <div class="medal-bar"><h2 id="medal-title">ZP 动态徽章</h2>
+  <button type="button" id="toggle-motion">暂停</button>
+  <button type="button" id="dismiss" aria-label="关闭徽章"><svg><use href="#close"/></svg></button>
+ </div>
+ <div class="stage-coin coin"><img alt=""><video muted loop playsinline preload="none"></video></div>
+ <p class="medal-name" aria-live="polite"></p>
+ <div class="choices" role="group" aria-label="选择徽章材质">{{CHOICES}}</div>
 </dialog>
 </body>
 </html>
