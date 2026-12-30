@@ -10,6 +10,16 @@
     "device": "电脑或手机横屏"
   },
   {
+    "id": "night-feast",
+    "title": "吃饱再上路 · 爆单版",
+    "category": "game",
+    "tag": "肉鸽塔防",
+    "description": "在黄泉夜市摆摊，甩串、投包子、敲锣开席，喂饱赶着过桥的鬼客。",
+    "url": "https://zp-night-feast.zhangpan983.chatgpt.site/",
+    "keywords": "吃饱再上路 爆单 黄泉夜市 肉鸽 塔防 Roguelike 休闲 美食 双王抢席 手机",
+    "device": "鼠标或触屏"
+  },
+  {
     "id": "rush",
     "title": "雪岭狂奔",
     "category": "game",

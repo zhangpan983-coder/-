@@ -8,9 +8,9 @@
 
 **[打开作品集](https://zp-collection.zhangpan983.chatgpt.site/)**　　**[直接玩抖音小站游戏](https://zp-collection.zhangpan983.chatgpt.site/#douyin)**　　**[下载作品集 ZIP](https://github.com/zhangpan983-coder/-/archive/refs/heads/main.zip)**
 
-24 件作品　/　25 个体验入口
+25 件作品　/　26 个体验入口
 
-**[场景漫游 · 4](#roam)**　　**[抖音小站游戏 · 12](#douyin)**　　**[互动游戏 · 3](#game)**　　**[创意网站 · 5](#web)**
+**[场景漫游 · 4](#roam)**　　**[抖音小站游戏 · 12](#douyin)**　　**[互动游戏 · 4](#game)**　　**[创意网站 · 5](#web)**
 
 <a href="dist/badges/01.mp4"><img src="dist/icons/01.png" width="56" alt="草莓粉汽水玻璃" title="草莓粉汽水玻璃"></a> <a href="dist/badges/02.mp4"><img src="dist/icons/02.png" width="56" alt="霜感蓝光" title="霜感蓝光"></a> <a href="dist/badges/03.mp4"><img src="dist/icons/03.png" width="56" alt="酸铬银" title="酸铬银"></a> <a href="dist/badges/04.mp4"><img src="dist/icons/04.png" width="56" alt="霓虹粉黑曜" title="霓虹粉黑曜"></a> <a href="dist/badges/05.mp4"><img src="dist/icons/05.png" width="56" alt="液态玻璃" title="液态玻璃"></a> <a href="dist/badges/06.mp4"><img src="dist/icons/06.png" width="56" alt="冰蓝珍珠" title="冰蓝珍珠"></a> <a href="dist/badges/07.mp4"><img src="dist/icons/07.png" width="56" alt="霓虹街机" title="霓虹街机"></a> <a href="dist/badges/08.mp4"><img src="dist/icons/08.png" width="56" alt="霓虹绿" title="霓虹绿"></a> <a href="dist/badges/09.mp4"><img src="dist/icons/09.png" width="56" alt="彩虹光环" title="彩虹光环"></a>
 
@@ -144,23 +144,31 @@
 
 <a name="game"></a>
 
-## 互动游戏　·　3
+## 互动游戏　·　4
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+<a href="https://zp-night-feast.zhangpan983.chatgpt.site/"><img src="dist/covers/night-feast.jpg" width="100%" alt="吃饱再上路 · 爆单版"></a>
+<p><strong><a href="https://zp-night-feast.zhangpan983.chatgpt.site/">吃饱再上路 · 爆单版</a></strong>　<sub>肉鸽塔防</sub></p>
+<p>在黄泉夜市摆摊，甩串、投包子、敲锣开席，喂饱赶着过桥的鬼客。</p>
+<sub>鼠标或触屏</sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://zp-horn-rush.zhangpan983.chatgpt.site/"><img src="dist/covers/rush.jpg" width="100%" alt="雪岭狂奔"></a>
 <p><strong><a href="https://zp-horn-rush.zhangpan983.chatgpt.site/">雪岭狂奔</a></strong>　<sub>雪山竞速</sub></p>
 <p>选一头坐骑，越过吊桥和冰洞，冲下 1.91 公里的雪道。</p>
 <sub>键盘或触屏</sub>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://zp-saltrise.zhangpan983.chatgpt.site/"><img src="dist/covers/salt.jpg" width="100%" alt="咸鱼飞升"></a>
 <p><strong><a href="https://zp-saltrise.zhangpan983.chatgpt.site/">咸鱼飞升</a></strong>　<sub>休闲切菜</sub></p>
 <p>试着切中这条总能躲过菜刀的咸鱼，解锁九件隐藏奖励。</p>
 <sub>鼠标或触屏</sub>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://zp-ccsu.zhangpan983.chatgpt.site/"><img src="dist/covers/ccsu.jpg" width="100%" alt="长大日记"></a>
 <p><strong><a href="https://zp-ccsu.zhangpan983.chatgpt.site/">长大日记</a></strong>　<sub>像素校园</sub></p>
 <p>在像素版长沙学院逛双湖、找同学，为琴湖音乐会收集六段声音。</p>
