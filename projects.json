@@ -34,6 +34,126 @@
     }
   },
   {
+    "id": "tap-boost",
+    "title": "屁力登月",
+    "category": "douyin",
+    "tag": "喷气飞行",
+    "description": "点一下让太空猪喷气上升，连吃三颗红薯，冲上月球。",
+    "url": "games/boost.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第四弹 飞猪 彩虹屁 涡轮",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-dj",
+    "title": "鸡鸭打碟",
+    "category": "douyin",
+    "tag": "记忆跟唱",
+    "description": "选一只动物领唱，记下亮起的顺序，跟着节拍把叫声打回去。",
+    "url": "games/dj.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第四弹 电音 DJ 青蛙 奶牛 音乐",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-frost",
+    "title": "地府装空调",
+    "category": "douyin",
+    "tag": "管道解谜",
+    "description": "转动管道给阎王送冷气。他说要十八度，没说要负的。",
+    "url": "games/frost.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第四弹 制冷 冰冻 孟婆",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-wok",
+    "title": "这锅不背",
+    "category": "douyin",
+    "tag": "反弹弹射",
+    "description": "瞄准再把锅甩回去。连弹四次，金锅帮你追着周报打。",
+    "url": "games/wok.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第三弹 打工 黑锅 老板",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-retort",
+    "title": "过年嘴替",
+    "category": "douyin",
+    "tag": "接梗选句",
+    "description": "大姨又问工资了。选一句回她，试试能不能让她笑到喷茶。",
+    "url": "games/retort.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第三弹 春节 亲戚 拜年 大鹅 对话",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-monkey",
+    "title": "围住吗喽",
+    "category": "douyin",
+    "tag": "围堵解谜",
+    "description": "小猴顺走了奶茶。每回合放一个路锥，赶在它逃跑前封住出口。",
+    "url": "games/monkey.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第三弹 猴子 吗娄 猴哥 奶茶 路障",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-boss",
+    "title": "老板来了",
+    "category": "douyin",
+    "tag": "摸鱼反应",
+    "description": "点一下掏出手机，老板探头前再点一下，装作一直在工作。",
+    "url": "games/boss.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第二弹 仓鼠 办公室 上班 打工",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-food",
+    "title": "干饭不踩雷",
+    "category": "douyin",
+    "tag": "左右换位",
+    "description": "点一下让卡皮巴拉换边。接住鸡腿，别让炸弹落进盘子。",
+    "url": "games/food.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第二弹 水豚 躲避 接食物",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-odd",
+    "title": "谁是显眼包",
+    "category": "douyin",
+    "tag": "观察找茬",
+    "description": "一群小鸡里只有一只表情不同。把它揪出来，连对还能加时。",
+    "url": "games/odd.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第二弹 找不同 墨镜 眼力",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-monday",
+    "title": "打飞周一",
+    "category": "douyin",
+    "tag": "卡点出拳",
+    "description": "盯住指针，进绿区就出拳。十拳之内，能让周一飞多远？",
+    "url": "games/monday.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第一弹 暴击 闹钟 拳击 解压",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-cats",
+    "title": "猫猫叠高高",
+    "category": "douyin",
+    "tag": "落猫搭塔",
+    "description": "看准猫背再松爪，把一只只猫摞成一座摇摇晃晃的猫塔。",
+    "url": "games/cats.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第一弹 小猫 堆叠 抓娃娃",
+    "device": "鼠标或手机竖屏"
+  },
+  {
+    "id": "tap-desk",
+    "title": "工位大消除",
+    "category": "douyin",
+    "tag": "连锁消除",
+    "description": "点相连的同类物品，用火箭和连锁反应，十二步清空办公桌。",
+    "url": "games/desk.html",
+    "keywords": "摸鱼乐园 小游戏 单指 第一弹 下班 清桌 办公室 解压",
+    "device": "鼠标或手机竖屏"
+  },
+  {
     "id": "salt",
     "title": "咸鱼飞升",
     "category": "game",
